@@ -16,14 +16,14 @@ This guide breaks down the 8-week development timeline into actionable daily tas
 - [ x ] Initialize React + Vite project
 - [ x ] Install all dependencies (see SETUP_GUIDE.md)
 - [ x ] Configure Tailwind with Fortune Society colors
-- [ ] Set up Git repository and push to GitHub
+- [ x ] Set up Git repository and push to GitHub
 
 **Afternoon:**
-- [ ] Create folder structure (components, pages, services, etc.)
-- [ ] Set up `.env` and `.env.example`
-- [ ] Configure `vite.config.ts` for path aliases
-- [ ] Test dev server runs (`pnpm dev`)
-- [ ] Create basic `App.tsx` with "Hello World"
+- [ x ] Create folder structure (components, pages, services, etc.)
+- [ x ] Set up `.env` and `.env.example`
+- [ x ] Configure `vite.config.ts` for path aliases
+- [ x ] Test dev server runs (`npm run dev`)
+- [ x ] Create basic `App.tsx` with "Hello World"
 
 **Resources:**
 - Vite docs: https://vitejs.dev/guide/
@@ -34,18 +34,18 @@ This guide breaks down the 8-week development timeline into actionable daily tas
 ### Day 2: Database Setup (4-6 hours)
 
 **Morning:**
-- [ ] Review DATABASE_SCHEMA.md thoroughly
-- [ ] Copy schema SQL to Supabase SQL Editor
-- [ ] Run migration (create all tables)
-- [ ] Verify tables in Table Editor
-- [ ] Enable RLS (Row Level Security) on all tables
+- [ x ] Review DATABASE_SCHEMA.md thoroughly
+- [ x ] Copy schema SQL to Supabase SQL Editor
+- [ x ] Run migration (create all tables)
+- [ x ] Verify tables in Table Editor
+- [ x ] Enable RLS (Row Level Security) on all tables
 
 **Afternoon:**
-- [ ] Create seed data script
-- [ ] Insert mock users (3 participants, 1 admin, 1 staff)
-- [ ] Insert 5-10 mock classes
-- [ ] Insert 3-5 achievements
-- [ ] Test queries in Supabase SQL Editor
+- [ x ] Create seed data script
+- [ x ] Insert mock users (3 participants, 1 admin, 1 staff)
+- [ x ] Insert 5-10 mock classes
+- [ x ] Insert 3-5 achievements
+- [ x ] Test queries in Supabase SQL Editor
 
 **Challenges:**
 - Understanding JSONB column types
@@ -56,14 +56,14 @@ This guide breaks down the 8-week development timeline into actionable daily tas
 ### Day 3: Supabase Integration (4-6 hours)
 
 **Morning:**
-- [ ] Create `src/services/supabase.ts`
-- [ ] Initialize Supabase client with env variables
-- [ ] Export typed client
+- [ x ] Create `src/services/supabase.ts`
+- [ x ] Initialize Supabase client with env variables
+- [ x ] Export typed client
 - [ ] Create `src/types/user.types.ts`
 - [ ] Define User, Profile interfaces
 
 **Afternoon:**
-- [ ] Create `src/services/auth.service.ts`
+- [ x ] Create `src/services/auth.service.ts`
 - [ ] Implement signup function
 - [ ] Implement login function
 - [ ] Implement logout function
